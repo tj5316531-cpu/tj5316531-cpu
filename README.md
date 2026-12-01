@@ -1,16 +1,53 @@
-## Hi there 👋
+# Hi, I'm Tariq 👋
 
-<!--
-**tj5316531-cpu/tj5316531-cpu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Cybersecurity Student | Python Learner | Aspiring Security Professional
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Cybersecurity student interested in information security, programming, and learning how technology can be protected against security threats.
+
+I'm currently learning Python and developing my programming skills by building practical projects.
+
+## 🔐 Areas of Interest
+
+- Cybersecurity
+- Information Security
+- Network Security
+- Ethical Hacking
+- Python Programming
+- Web Application Security
+
+## 💻 Technologies & Skills
+
+- Python (Learning)
+- HTML & CSS
+- Flask
+- SQLite
+- Git & GitHub
+- Gmail API & OAuth 2.0
+
+## 🚀 My Projects
+
+### 1. InvoicePilot – Invoice & Payment Reminder SaaS
+
+A Python Flask-based web application for invoice management, payment tracking, and automated email reminders.
+
+**Technologies:** Python, Flask, SQLite, Gmail API, OAuth 2.0, HTML, CSS.
+
+[View Project](https://github.com/tj5316531-cpu/InvoicePilot-Reminder-Bot)
+
+## 🎯 Current Learning Goals
+
+- Improve Python programming skills.
+- Learn cybersecurity fundamentals.
+- Understand network security.
+- Explore ethical hacking in authorized lab environments.
+- Build practical cybersecurity projects.
+
+## 📫 Connect With Me
+
+- GitHub: [@tj5316531-cpu](https://github.com/tj5316531-cpu)
+
+---
+
+⭐ Thanks for visiting my profile!
